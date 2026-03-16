@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "MBTI Personality Test",
+    "headerTitle": "MBTI Personality Test",
+    "subtitle": "Discover Your Personality Type",
+    "description": "Understand your strengths and growth areas"
+  },
+  "home": {
+    "startButton": "Start Test",
+    "shareTwitter": "Share to X",
+    "shareFacebook": "Share to Facebook",
+    "shareLine": "Share to LINE",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "developedBy": "Developed by kd05.com",
+    "footer": {
+      "questions": "60 questions",
+      "time": "~10 minutes",
+      "types": "16 personality types"
+    },
+    "privacy": "No data is stored on our servers. Your results run entirely in your browser.",
+    "features": {
+      "noSignup": "No Sign Up Required",
+      "free": "Free to Use",
+      "privacy": "Privacy Safe",
+      "opensource": "Open Source"
+    }
+  },
+  "test": {
+    "progress": "Question {current} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "submit": "Submit"
+  },
+  "result": {
+    "title": "Your Personality Type",
+    "shareTitle": "Share Result",
+    "shareTwitter": "Share to X",
+    "shareFacebook": "Share to Facebook",
+    "shareLine": "Share to LINE",
+    "copyLink": "Copy Link",
+    "shareButton": "Share My Result",
+    "retakeButton": "Retake Test",
+    "copied": "Copied!",
+    "loading": "Loading...",
+    "dimension": {
+      "EI": "Energy",
+      "SN": "Information",
+      "TF": "Decision",
+      "JP": "Lifestyle"
+    },
+    "traits": {
+      "strengths": "Strengths",
+      "growth": "Growth Areas"
+    }
+  },
+  "share": {
+    "title": "{name}'s Result",
+    "cta": "Take Your Own Test",
+    "ctaDescription": "Want to discover your personality type?",
+    "loading": "Loading..."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Auto"
+  },
+  "language": {
+    "en": "English",
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "ja": "日本語"
+  },
+  "seo": {
+    "title": "MBTI Personality Test - Discover Your Type",
+    "description": "Discover your personality type with our free MBTI test. 60 questions, 16 personality types, understand your strengths and growth areas."
+  }
+}

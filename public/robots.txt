@@ -1,0 +1,18 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://mbti.kd05.com/sitemap.xml
+
+# Disallow private pages (if any)
+Disallow: /api/
+Disallow: /*.json$
+
+# Allow crawlers to access static assets
+Allow: /assets/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$

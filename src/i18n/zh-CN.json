@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "MBTI 人格测试",
+    "headerTitle": "MBTI 人格测试",
+    "subtitle": "发现你的性格类型",
+    "description": "了解你的优势与成长方向"
+  },
+  "home": {
+    "startButton": "开始测试",
+    "shareTwitter": "分享到 X",
+    "shareFacebook": "分享到 Facebook",
+    "shareLine": "分享到 LINE",
+    "copyLink": "复制链接",
+    "copied": "已复制！",
+    "developedBy": "由 kd05.com 开发",
+    "footer": {
+      "questions": "60 道题目",
+      "time": "约 10 分钟",
+      "types": "16 种人格类型"
+    },
+    "privacy": "服务器不会存储任何数据，答题结果完全在您的浏览器中运行。",
+    "features": {
+      "noSignup": "无需注册",
+      "free": "免费使用",
+      "privacy": "隐私安全",
+      "opensource": "代码开源"
+    }
+  },
+  "test": {
+    "progress": "第 {current} 题 / 共 {total} 题",
+    "previous": "上一题",
+    "next": "下一题",
+    "submit": "提交"
+  },
+  "result": {
+    "title": "你的性格类型",
+    "shareTitle": "分享结果",
+    "shareTwitter": "分享到 X",
+    "shareFacebook": "分享到 Facebook",
+    "shareLine": "分享到 LINE",
+    "copyLink": "复制链接",
+    "shareButton": "分享我的结果",
+    "retakeButton": "重新测试",
+    "copied": "已复制！",
+    "loading": "加载中...",
+    "dimension": {
+      "EI": "能量来源",
+      "SN": "信息感知",
+      "TF": "决策方式",
+      "JP": "生活态度"
+    },
+    "traits": {
+      "strengths": "核心优势",
+      "growth": "成长建议"
+    }
+  },
+  "share": {
+    "title": "{name} 的测试结果",
+    "cta": "开始我的测试",
+    "ctaDescription": "想知道你的性格类型吗？",
+    "loading": "加载中..."
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "auto": "跟随系统"
+  },
+  "language": {
+    "en": "English",
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "ja": "日本語"
+  },
+  "seo": {
+    "title": "MBTI 人格测试 - 发现你的性格类型",
+    "description": "免费 MBTI 人格测试，60 道题目，16 种人格类型，了解你的优势与成长方向。"
+  }
+}
